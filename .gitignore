@@ -28,3 +28,7 @@
 
 # Import Configs
 /config/import
+
+# Client & patches
+/client
+/patch/data

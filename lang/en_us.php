@@ -83,6 +83,8 @@ return array(
     'NewsLabel'               => 'News',
     'DownloadsLabel'          => 'Downloads',
     'RulesLabel'              => 'Rules',
+    'WebClientLabel'          => 'Web Client',
+    'DiscordLabel'            => 'Discord',
     'ContactUsLabel'          => 'Contact Us',
     'MyAccountLabel'          => 'My Account',
     'HistoryLabel'            => 'History',
